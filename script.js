@@ -4,4 +4,4 @@ const a = Math.random();
 const b = Math.random();
 const sum = a + b;
 
-console.log(chalk.yellow(`Сумма двух случайных чисел: ${a} + ${b} = ${sum}`));
+console.log(chalk.yellow(`Результат сложения: ${a} + ${b} = ${sum}`));
